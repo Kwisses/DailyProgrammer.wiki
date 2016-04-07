@@ -5,4 +5,6 @@ DailyProgrammer repository holds all of Kwistech's completed challenges from the
 
 Inside each difficulty folder are submodules that contain the challenges. The challenges are imported as submodules as they were first uploaded as gists. 
 
+More information can be found [here](http://www.kwisses.ca/dailyprogrammer-project/)
+
 Feel free to suggest improvements to my solutions as I am always looking to improve my programming skills.
